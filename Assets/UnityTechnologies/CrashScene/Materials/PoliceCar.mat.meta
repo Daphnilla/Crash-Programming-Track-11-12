@@ -1,0 +1,17 @@
+fileFormatVersion: 2
+guid: 3b5fac6ee8384794b8fb5b26c34f6492
+timeCreated: 1553582802
+licenseType: Store
+NativeFormatImporter:
+  externalObjects: {}
+  mainObjectFileID: 2100000
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 247618
+  packageName: 3D Crash Scene | Certification Courseware
+  packageVersion: 1.1
+  assetPath: Assets/UnityTechnologies/CrashScene/Materials/PoliceCar.mat
+  uploadId: 568597

@@ -1,0 +1,17 @@
+fileFormatVersion: 2
+guid: 2bcffd1f018d24f43b9ca39be47cd5ec
+timeCreated: 1553563536
+licenseType: Store
+NativeFormatImporter:
+  externalObjects: {}
+  mainObjectFileID: 2100000
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 247618
+  packageName: 3D Crash Scene | Certification Courseware
+  packageVersion: 1.1
+  assetPath: Assets/UnityTechnologies/CrashScene/Materials/Road.mat
+  uploadId: 568597

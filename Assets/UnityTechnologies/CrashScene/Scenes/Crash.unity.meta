@@ -1,0 +1,16 @@
+fileFormatVersion: 2
+guid: 49275a76e0495dd4f9dc38491945068a
+timeCreated: 1553558475
+licenseType: Store
+DefaultImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 247618
+  packageName: 3D Crash Scene | Certification Courseware
+  packageVersion: 1.1
+  assetPath: Assets/UnityTechnologies/CrashScene/Scenes/Crash.unity
+  uploadId: 568597

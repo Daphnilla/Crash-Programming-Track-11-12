@@ -1,0 +1,16 @@
+fileFormatVersion: 2
+guid: 89a534d869bfccd49bebf7cb6fb244b6
+MonoImporter:
+  serializedVersion: 2
+  defaultReferences: []
+  executionOrder: 0
+  icon: {instanceID: 0}
+  userData: 
+  assetBundleName: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 247618
+  packageName: 3D Crash Scene | Certification Courseware
+  packageVersion: 1.1
+  assetPath: Assets/UnityTechnologies/CrashScene/Standard Assets/Cameras/Scripts/AbstractTargetFollower.cs
+  uploadId: 568597

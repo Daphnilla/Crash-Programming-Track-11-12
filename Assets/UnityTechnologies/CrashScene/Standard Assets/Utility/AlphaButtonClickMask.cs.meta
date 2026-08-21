@@ -1,0 +1,19 @@
+fileFormatVersion: 2
+guid: 971f44ba24a74294294daed00507d80e
+timeCreated: 1436868016
+licenseType: Store
+MonoImporter:
+  serializedVersion: 2
+  defaultReferences: []
+  executionOrder: 0
+  icon: {instanceID: 0}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 247618
+  packageName: 3D Crash Scene | Certification Courseware
+  packageVersion: 1.1
+  assetPath: Assets/UnityTechnologies/CrashScene/Standard Assets/Utility/AlphaButtonClickMask.cs
+  uploadId: 568597

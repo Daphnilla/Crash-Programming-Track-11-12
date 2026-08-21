@@ -1,0 +1,16 @@
+fileFormatVersion: 2
+guid: bf6c56c7f8c75ca4c99450be5aca5ace
+MonoImporter:
+  serializedVersion: 2
+  defaultReferences: []
+  executionOrder: 0
+  icon: {instanceID: 0}
+  userData: 
+  assetBundleName: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 247618
+  packageName: 3D Crash Scene | Certification Courseware
+  packageVersion: 1.1
+  assetPath: Assets/UnityTechnologies/CrashScene/Standard Assets/Vehicles/Aircraft/Scripts/LandingGear.cs
+  uploadId: 568597

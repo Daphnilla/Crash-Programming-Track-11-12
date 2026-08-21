@@ -1,0 +1,16 @@
+fileFormatVersion: 2
+guid: d08f91df3bd212f429df17f53ce2f364
+MonoImporter:
+  serializedVersion: 2
+  defaultReferences: []
+  executionOrder: 0
+  icon: {instanceID: 0}
+  userData: 
+  assetBundleName: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 247618
+  packageName: 3D Crash Scene | Certification Courseware
+  packageVersion: 1.1
+  assetPath: Assets/UnityTechnologies/CrashScene/Standard Assets/2D/Scripts/PlatformerCharacter2D.cs
+  uploadId: 568597

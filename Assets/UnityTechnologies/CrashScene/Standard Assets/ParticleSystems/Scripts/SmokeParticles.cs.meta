@@ -1,0 +1,16 @@
+fileFormatVersion: 2
+guid: 4414ab7cd3d674b449d233db0d583605
+MonoImporter:
+  serializedVersion: 2
+  defaultReferences: []
+  executionOrder: 0
+  icon: {instanceID: 0}
+  userData: 
+  assetBundleName: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 247618
+  packageName: 3D Crash Scene | Certification Courseware
+  packageVersion: 1.1
+  assetPath: Assets/UnityTechnologies/CrashScene/Standard Assets/ParticleSystems/Scripts/SmokeParticles.cs
+  uploadId: 568597
